@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-11-08 08:22:02 UTC",
+  "last_updated": "2026-11-15 08:40:40 UTC",
   "n_outputs": 181,
   "n_unclassified": 30,
   "n_with_abstract": 148,
-  "n_excluded": 136,
+  "n_excluded": 141,
   "publication_types": ["journal-article", "book", "book-chapter"],
   "score_threshold": 3,
   "max_themes": 3,

@@ -69,7 +69,7 @@ American Society for Microbiology (ASM)
 There is no publisher arrangement. If a submission is accepted for publication in an ASM hybrid journal and the funder requires a CC BY licence, the author (or library on their behalf) will contact the publisher to request use of a CC BY licence on the accepted version. Contact research-openaccess@glasgow.ac.uk for advice.
 Association for Computing Machinery (ACM)
 Biochemical Society (Portland Press)
-The University of Glasgow has an agreement with the Biochemical Society for 2026. The agreement covers articles by UofG corresponding authors accepted for publication in any Portland Press subscription (hybrid) or fully open access journal, regardless of funding source.
+The University of Glasgow has an agreement with the Biochemical Society in place until 31st December 2029. The agreement covers articles by UofG corresponding authors accepted for publication in any Portland Press subscription (hybrid) or fully open access journal, regardless of funding source.
 Eligible article types are Research / Review / Commentaries / Perspectives / Brief Reports.
 Please note Biochemical Society Transactions and Essays in Biochemistry are invitation only, commissioned review journals.
 Biomed Central (BMC)
@@ -162,6 +162,7 @@ The University of Glasgow has a Read & Publish agreement with Oxford University 
 The following titles are excluded from the agreement: American Journal of Respiratory and Critical Care Medicine, American Journal of Respiratory Cell and Molecular Biology, Annals of the American Thoracic Society, Reproduction.
 Peer J
 Please note the PeerJ membership has not be renewed for 1.1.26-31.12.26
+Portland Press (Biochemical Society)
 Public Library of Science (PLoS)
 The University of Glasgow has a pre-payment arrangement with PLoS which covers papers acknowledging a UKRI funding award held at the University. If your paper acknowledges a grant to the University from Wellcome Trust, British Heart Foundation or The Chief Scientist’s Office, costs may be covered by funds provided to the University by these funders. Please contact research-openaccess@glasgow.ac.uk to check the eligibility of your paper.
 The Royal Society

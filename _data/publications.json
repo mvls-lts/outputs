@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-08 08:21:50 UTC",
+  "last_updated": "2026-11-15 08:40:27 UTC",
   "n_authors": 70,
-  "n_publications": 1042,
-  "n_sotl": 317,
+  "n_publications": 1050,
+  "n_sotl": 322,
   "authors": [
     {
       "orcid_id": "0000-0002-0806-1081",
@@ -676,6 +676,22 @@
       "is_sotl": false
     },
     {
+      "title": "Sleep behaviours and difficulties in international event riders: a cross-sectional study",
+      "year": 2026,
+      "month": 11,
+      "day": 4,
+      "pub_date": "2026-11-04",
+      "journal": "Comparative Exercise Physiology",
+      "type": "journal-article",
+      "doi": "10.1163/17552559-bja10122",
+      "url": "https://doi.org/10.1163/17552559-bja10122",
+      "network_authors": "Sandy Wilson",
+      "network_authors_school": "Sandy Wilson [Graduate School]",
+      "network_orcids": "0000-0002-9313-4280",
+      "network_schools": "Graduate School",
+      "is_sotl": false
+    },
+    {
       "title": "Perceptual Aberrations across Illness Stages of Schizophrenia: Self-Experienced Auditory and Visual Dysfunctions and their Associations with Clinical and Cognitive Features",
       "year": 2026,
       "month": 11,
@@ -705,6 +721,34 @@
       "network_schools": "School of Medicine Dentistry and Nursing; Scool of Medicine, Dentistry and Nursing",
       "is_sotl": true,
       "sotl_matched_on": "journal"
+    },
+    {
+      "title": "Amplifying Student Voice Through Medical Humanities: A Poem Writing Workshop on Social Determinants of Health",
+      "year": 2026,
+      "month": 10,
+      "day": 29,
+      "pub_date": "2026-10-29",
+      "type": "conference-paper",
+      "network_authors": "Katie Brown",
+      "network_authors_school": "Katie Brown [School of Health and Wellbeing]",
+      "network_orcids": "0009-0003-8516-6199",
+      "network_schools": "School of Health and Wellbeing",
+      "is_sotl": true,
+      "sotl_matched_on": "keyword"
+    },
+    {
+      "title": "Teaching Together to Care Better: An Interprofessional Approach to Frailty and Future Care Planning",
+      "year": 2026,
+      "month": 10,
+      "day": 29,
+      "pub_date": "2026-10-29",
+      "type": "conference-paper",
+      "network_authors": "Katie Brown",
+      "network_authors_school": "Katie Brown [School of Health and Wellbeing]",
+      "network_orcids": "0009-0003-8516-6199",
+      "network_schools": "School of Health and Wellbeing",
+      "is_sotl": true,
+      "sotl_matched_on": "keyword"
     },
     {
       "title": "Veterinary Student Experience and Learning Using a 4D Electrocardiogram Simulator",
@@ -788,6 +832,20 @@
       "sotl_matched_on": "keyword"
     },
     {
+      "title": "Student Belonging and the Hidden Curriculum of Isolation: An Update",
+      "year": 2026,
+      "month": 9,
+      "day": 11,
+      "pub_date": "2026-09-11",
+      "type": "conference-paper",
+      "network_authors": "Hayley Connell",
+      "network_authors_school": "Hayley Connell [School of Health and Wellbeing]",
+      "network_orcids": "0009-0009-9107-2520",
+      "network_schools": "School of Health and Wellbeing",
+      "is_sotl": true,
+      "sotl_matched_on": "keyword"
+    },
+    {
       "title": "Transformational Change: But Where are the Gender Marginalised Students? From Feedback to Action",
       "year": 2026,
       "month": 9,
@@ -799,6 +857,20 @@
       "network_authors_school": "Susan Lindsay [MVLS Graduate School]",
       "network_orcids": "0000-0003-4241-4933",
       "network_schools": "MVLS Graduate School",
+      "is_sotl": true,
+      "sotl_matched_on": "keyword"
+    },
+    {
+      "title": "Do We Still Need to Talk About Active Learning? The Case For and Against...",
+      "year": 2026,
+      "month": 9,
+      "day": 4,
+      "pub_date": "2026-09-04",
+      "type": "conference-paper",
+      "network_authors": "Helena Paterson",
+      "network_authors_school": "Helena Paterson [School of Psychology and Neuroscience]",
+      "network_orcids": "0000-0001-7715-5973",
+      "network_schools": "School of Psychology and Neuroscience",
       "is_sotl": true,
       "sotl_matched_on": "keyword"
     },
@@ -880,6 +952,19 @@
       "network_authors_school": "Ashley Robertson [School of Psychology and Neuroscience]",
       "network_orcids": "0000-0001-9914-3199",
       "network_schools": "School of Psychology and Neuroscience",
+      "is_sotl": false
+    },
+    {
+      "title": "Workshop: Realistic Sustainable Medicine - Juggling Hats for Excellence in Everyday General Practice",
+      "year": 2026,
+      "month": 8,
+      "day": 25,
+      "pub_date": "2026-08-25",
+      "type": "conference-paper",
+      "network_authors": "Katie Brown",
+      "network_authors_school": "Katie Brown [School of Health and Wellbeing]",
+      "network_orcids": "0009-0003-8516-6199",
+      "network_schools": "School of Health and Wellbeing",
       "is_sotl": false
     },
     {
@@ -3107,6 +3192,20 @@
       "network_authors_school": "Hayley Connell [School of Health and Wellbeing]",
       "network_orcids": "0009-0009-9107-2520",
       "network_schools": "School of Health and Wellbeing",
+      "is_sotl": true,
+      "sotl_matched_on": "keyword"
+    },
+    {
+      "title": "Sleep Health in Student-Athletes Exposed to Early Morning Training",
+      "year": 2025,
+      "month": 6,
+      "day": 6,
+      "pub_date": "2025-06-06",
+      "type": "conference-paper",
+      "network_authors": "Sandy Wilson",
+      "network_authors_school": "Sandy Wilson [Graduate School]",
+      "network_orcids": "0000-0002-9313-4280",
+      "network_schools": "Graduate School",
       "is_sotl": true,
       "sotl_matched_on": "keyword"
     },
@@ -10241,6 +10340,21 @@
       "network_schools": "School of Medicine Dentistry and Nursing",
       "is_sotl": true,
       "sotl_matched_on": "keyword"
+    },
+    {
+      "title": "The Differences in Smoking Motives, Habits and Attentional Bias in Nicotine Dependent and Non-dependent Smokers",
+      "year": 2018,
+      "month": 4,
+      "day": 25,
+      "pub_date": "2018-04-25",
+      "type": "preprint",
+      "doi": "10.31237/osf.io/ahqvm",
+      "url": "https://doi.org/10.31237/osf.io/ahqvm",
+      "network_authors": "James Bartlett",
+      "network_authors_school": "James Bartlett [School of Psychology and Neuroscience]",
+      "network_orcids": "0000-0002-4191-5245",
+      "network_schools": "School of Psychology and Neuroscience",
+      "is_sotl": false
     },
     {
       "title": "Enhancing theoretical understanding of a practical biology course using active and self-directed learning strategies",
