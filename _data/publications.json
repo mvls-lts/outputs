@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-22 09:06:15 UTC",
+  "last_updated": "2026-11-29 09:41:17 UTC",
   "n_authors": 70,
-  "n_publications": 1050,
-  "n_sotl": 322,
+  "n_publications": 1052,
+  "n_sotl": 323,
   "authors": [
     {
       "orcid_id": "0000-0002-0806-1081",
@@ -644,6 +644,22 @@
       "sotl_matched_on": "keyword"
     },
     {
+      "title": "Why early pathology input matters in biologically rich cancer trials",
+      "year": 2026,
+      "month": 12,
+      "day": 5,
+      "pub_date": "2026-12-05",
+      "journal": "British Journal of Cancer",
+      "type": "journal-article",
+      "doi": "10.1038/s41416-026-03605-9",
+      "url": "https://doi.org/10.1038/s41416-026-03605-9",
+      "network_authors": "Tomoko Iwata",
+      "network_authors_school": "Tomoko Iwata [Scool of Medicine, Dentistry and Nursing]",
+      "network_orcids": "0000-0002-9634-9738",
+      "network_schools": "Scool of Medicine, Dentistry and Nursing",
+      "is_sotl": false
+    },
+    {
       "title": "Amino Acid—Who R You? An interactive browser-based game for learning amino acid properties",
       "year": 2026,
       "month": 12,
@@ -784,6 +800,22 @@
       "is_sotl": false
     },
     {
+      "title": "Enhancing Inclusive Education Through AI: Supporting Neurodivergent Students and Staff in UK Higher Education",
+      "year": 2026,
+      "month": 10,
+      "pub_date": "2026-10-01",
+      "journal": "SAMYRAD 2026: Smart Algorithms & Models: Your Reach to Advanced Dialogues (SAMYRAD Open-Access Proceedings)",
+      "type": "conference-paper",
+      "doi": "10.68286/samyrad2026.412",
+      "url": "https://doi.org/10.68286/samyrad2026.412",
+      "network_authors": "Helena Paterson",
+      "network_authors_school": "Helena Paterson [School of Psychology and Neuroscience]",
+      "network_orcids": "0000-0001-7715-5973",
+      "network_schools": "School of Psychology and Neuroscience",
+      "is_sotl": true,
+      "sotl_matched_on": "keyword"
+    },
+    {
       "title": "Lecture Capture, Access, and the Attendance Question in Post-Pandemic Higher Education",
       "year": 2026,
       "month": 9,
@@ -921,22 +953,6 @@
       "network_authors_school": "Jenny Clancy [School of Medicine, Dentistry, & Nursing]",
       "network_orcids": "0000-0002-1568-2046",
       "network_schools": "School of Medicine, Dentistry, & Nursing",
-      "is_sotl": false
-    },
-    {
-      "title": "Why early pathology input matters in biologically rich cancer trials",
-      "year": 2026,
-      "month": 9,
-      "day": 1,
-      "pub_date": "2026-09-01",
-      "journal": "British Journal of Cancer",
-      "type": "journal-article",
-      "doi": "10.1038/s41416-026-03605-9",
-      "url": "https://doi.org/10.1038/s41416-026-03605-9",
-      "network_authors": "Tomoko Iwata",
-      "network_authors_school": "Tomoko Iwata [Scool of Medicine, Dentistry and Nursing]",
-      "network_orcids": "0000-0002-9634-9738",
-      "network_schools": "Scool of Medicine, Dentistry and Nursing",
       "is_sotl": false
     },
     {
@@ -15708,6 +15724,19 @@
       "type": "journal-article",
       "doi": "10.1016/s0010-0277(01)00147-0",
       "url": "https://doi.org/10.1016/S0010-0277(01)00147-0",
+      "network_authors": "Helena Paterson",
+      "network_authors_school": "Helena Paterson [School of Psychology and Neuroscience]",
+      "network_orcids": "0000-0001-7715-5973",
+      "network_schools": "School of Psychology and Neuroscience",
+      "is_sotl": false
+    },
+    {
+      "title": "The Role of Velocity in Affect Discrimination",
+      "year": 2001,
+      "pub_date": "2001-01-01",
+      "journal": "Proceedings of the Annual Meeting of the Cognitive Science Society",
+      "type": "journal-article",
+      "url": "https://escholarship.org/uc/item/3191m9bh",
       "network_authors": "Helena Paterson",
       "network_authors_school": "Helena Paterson [School of Psychology and Neuroscience]",
       "network_orcids": "0000-0001-7715-5973",
