@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-11-29 09:41:25 UTC",
-  "n_outputs": 181,
+  "last_updated": "2026-12-06 09:43:19 UTC",
+  "n_outputs": 182,
   "n_unclassified": 30,
-  "n_with_abstract": 148,
-  "n_excluded": 142,
+  "n_with_abstract": 149,
+  "n_excluded": 141,
   "publication_types": ["journal-article", "book", "book-chapter"],
   "score_threshold": 3,
   "max_themes": 3,
@@ -68,7 +68,7 @@
     {
       "id": "inclusion-wellbeing",
       "label": "Inclusive education & student wellbeing",
-      "n": 39
+      "n": 40
     },
     {
       "id": "employability",
@@ -78,7 +78,7 @@
     {
       "id": "transitions-voice",
       "label": "Transitions, engagement & student voice",
-      "n": 14
+      "n": 15
     },
     {
       "id": "sustainability-global",
@@ -105,6 +105,20 @@
       "themes": "",
       "theme_source": "unclassified",
       "n_themes": 0
+    },
+    {
+      "title": "Ten simple rules for inclusively supporting attendance and engagement in higher education",
+      "year": 2026,
+      "journal": "PLOS Computational Biology",
+      "type": "journal-article",
+      "doi": "10.1371/journal.pcbi.1014961",
+      "url": "https://doi.org/10.1371/journal.pcbi.1014961",
+      "network_authors": "Emily Nordmann",
+      "network_authors_school": "Emily Nordmann [School of Psychology and Neuroscience]",
+      "network_schools": "School of Psychology and Neuroscience",
+      "themes": "inclusion-wellbeing;transitions-voice",
+      "theme_source": "auto",
+      "n_themes": 2
     },
     {
       "title": "Seeing ourselves in anatomy: Embedding equity, diversity, and inclusivity to transform learning in a UK BSc curriculum",

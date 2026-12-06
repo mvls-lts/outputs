@@ -1,5 +1,4 @@
 Skip to main content
-The University of Glasgow uses cookies for analytics. Find out more about our Privacy policy. privacy settings accept
 We use cookies
 Necessary cookies
 Necessary cookies enable core functionality. The website cannot function properly without these cookies, and can only be disabled by changing your browser preferences.
@@ -8,7 +7,7 @@ Analytical cookies help us improve our website. We use Google Analytics. All dat
 Clarity
 Clarity helps us to understand our users’ behaviour by visually representing their clicks, taps and scrolling. All data is anonymised.
 Privacy policy
-close
+Close
 Study
 Research
 Explore

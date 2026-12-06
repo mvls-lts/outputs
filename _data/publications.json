@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-29 09:41:17 UTC",
+  "last_updated": "2026-12-06 09:43:11 UTC",
   "n_authors": 70,
-  "n_publications": 1052,
+  "n_publications": 1053,
   "n_sotl": 323,
   "authors": [
     {
@@ -660,6 +660,22 @@
       "is_sotl": false
     },
     {
+      "title": "Case study of the evolution of the positionality-focused power shift game",
+      "year": 2026,
+      "month": 12,
+      "day": 3,
+      "pub_date": "2026-12-03",
+      "journal": "Equity in Education & Society",
+      "type": "journal-article",
+      "doi": "10.1177/27526461261509399",
+      "url": "https://doi.org/10.1177/27526461261509399",
+      "network_authors": "Mia Wilson; Laura Sharp",
+      "network_authors_school": "Mia Wilson [School of Health & Wellbeing]; Laura Sharp [School of Health & Wellbeing]",
+      "network_orcids": "0000-0002-2155-8658; 0000-0003-4496-6141",
+      "network_schools": "School of Health & Wellbeing",
+      "is_sotl": false
+    },
+    {
       "title": "Amino Acid—Who R You? An interactive browser-based game for learning amino acid properties",
       "year": 2026,
       "month": 12,
@@ -692,6 +708,23 @@
       "is_sotl": false
     },
     {
+      "title": "Ten simple rules for inclusively supporting attendance and engagement in higher education",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "pub_date": "2026-12-01",
+      "journal": "PLOS Computational Biology",
+      "type": "journal-article",
+      "doi": "10.1371/journal.pcbi.1014961",
+      "url": "https://doi.org/10.1371/journal.pcbi.1014961",
+      "network_authors": "Emily Nordmann",
+      "network_authors_school": "Emily Nordmann [School of Psychology and Neuroscience]",
+      "network_orcids": "0000-0002-0806-1081",
+      "network_schools": "School of Psychology and Neuroscience",
+      "is_sotl": true,
+      "sotl_matched_on": "keyword"
+    },
+    {
       "title": "Sleep behaviours and difficulties in international event riders: a cross-sectional study",
       "year": 2026,
       "month": 11,
@@ -708,7 +741,7 @@
       "is_sotl": false
     },
     {
-      "title": "Perceptual Aberrations across Illness Stages of Schizophrenia: Self-Experienced Auditory and Visual Dysfunctions and their Associations with Clinical and Cognitive Features",
+      "title": "Perceptual Aberrations across Illness Stages of Schizophrenia Self Experienced Auditory and Visual Dysfunctions and their Associations with Clinical and Cognitive Features",
       "year": 2026,
       "month": 11,
       "day": 2,
@@ -1168,22 +1201,6 @@
       "sotl_matched_on": "keyword"
     },
     {
-      "title": "Ten Simple Rules for Inclusively Supporting Attendance and Engagement in Higher Education",
-      "year": 2026,
-      "month": 7,
-      "day": 3,
-      "pub_date": "2026-07-03",
-      "type": "preprint",
-      "doi": "10.35542/osf.io/3pd6s",
-      "url": "https://doi.org/10.35542/osf.io/3pd6s_v2",
-      "network_authors": "Emily Nordmann",
-      "network_authors_school": "Emily Nordmann [School of Psychology and Neuroscience]",
-      "network_orcids": "0000-0002-0806-1081",
-      "network_schools": "School of Psychology and Neuroscience",
-      "is_sotl": true,
-      "sotl_matched_on": "keyword"
-    },
-    {
       "title": "Beyond the myths: Epistemic justice in curriculum contestation",
       "year": 2026,
       "month": 7,
@@ -1386,6 +1403,21 @@
       "sotl_matched_on": "keyword"
     },
     {
+      "title": "Top Tips for Responsible Gen-AI from a Higher Education Community of Practice",
+      "year": 2026,
+      "month": 5,
+      "day": 29,
+      "pub_date": "2026-05-29",
+      "journal": "Society for Experimental Biology (SEB)",
+      "type": "conference-paper",
+      "network_authors": "Denise Hough",
+      "network_authors_school": "Denise Hough [School of Biodiversity, One Health and Veterinary Medicine]",
+      "network_orcids": "0000-0002-5478-693X",
+      "network_schools": "School of Biodiversity, One Health and Veterinary Medicine",
+      "is_sotl": true,
+      "sotl_matched_on": "keyword"
+    },
+    {
       "title": "How to… supervise open and efficient student research",
       "year": 2026,
       "month": 5,
@@ -1503,22 +1535,6 @@
       "network_orcids": "0000-0001-8262-9248",
       "network_schools": "MVLS Graduate School",
       "is_sotl": false
-    },
-    {
-      "title": "Top tips for responsible Gen-AI from a higher education community of practice",
-      "year": 2026,
-      "month": 4,
-      "day": 10,
-      "pub_date": "2026-04-10",
-      "journal": "Society for Experimental Biology (SEB)",
-      "type": "public-speech",
-      "url": "https://youtu.be/Jpqlhpbz4KQ?list=PLbQMipJZx270ZQIWDK8z0aRZJSjxPQzwq",
-      "network_authors": "Denise Hough",
-      "network_authors_school": "Denise Hough [School of Biodiversity, One Health and Veterinary Medicine]",
-      "network_orcids": "0000-0002-5478-693X",
-      "network_schools": "School of Biodiversity, One Health and Veterinary Medicine",
-      "is_sotl": true,
-      "sotl_matched_on": "keyword"
     },
     {
       "title": "Interprofessional Feedback for Communication Skills Development: Collaborative Learning Between Dentistry and Clinical Psychology Students",

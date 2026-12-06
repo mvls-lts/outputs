@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-29 09:41:19 UTC",
-  "n_records": 206,
-  "n_abstracts": 169,
+  "last_updated": "2026-12-06 09:43:12 UTC",
+  "n_records": 207,
+  "n_abstracts": 170,
   "records": [
     {
       "doi": "10.1002/ase.1894",
@@ -799,6 +799,12 @@
       "doi": "10.1371/journal.pcbi.1008242",
       "abstract": "As continued COVID-19 disruption looks likely across the world, perhaps until 2021, contingency plans are evolving in case of further disruption in the 2020-2021 academic year. This includes delivering face-to-face programs fully online for at least part of the upcoming academic year for new and continuing cohorts. This temporary pivot will necessitate distance teaching and learning across almost every conceivable pedagogy, from fundamental degrees to professionally accredited ones. Each institution, program, and course will have its own myriad of individualized needs; however, there is a common question that unites us all: how do we provide teaching and assessment to students in a manner that is accessible, fair, equitable, and provides the best learning whilst acknowledging the temporary nature of the pivot? No \"one size fits all\" solution exists, and many of the choices that need to be made will be far from simple; however, this paper provides a starting point and basic principles to facilitate discussions taking place around the globe by balancing what we know from the pedagogy of online learning with the practicalities imposed by this crisis and any future crises.",
       "subjects": "Innovative Teaching Methods; Online and Blended Learning; Online Learning and Analytics",
+      "source": "openalex"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1014961",
+      "abstract": "The paper sets out ten practical rules for supporting attendance and engagement that are designed to scale to real teaching conditions, including large classes and limited staff time, and each rule comes with concrete, low-cost ways to put it into practice. The rules treat monitoring as a way of noticing and supporting students rather than compelling them, and they build in flexibility and Universal Design for Learning as standard rather than as an exception. The aim throughout is to raise the floor for the students who face the most barriers without adding hurdles for everyone else.",
+      "subjects": "Higher Education Research Studies; Innovations in Educational Methods; Innovative Teaching Methods",
       "source": "openalex"
     },
     {
